@@ -1,8 +1,8 @@
 version: 2
 sources:
   - name: proseka
-    database: src
-    schema: main
+    database: "{{ 'src' if target.type == 'duckdb' else 'PROSEKA' }}"
+    schema: "{{ 'main' if target.type == 'duckdb' else 'RAW' }}"
     tables:
       - name: songs
       - name: charts
