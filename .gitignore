@@ -9,6 +9,7 @@ musics.json
 musicDifficulties.json
 airflow/airflow.db*
 failures.log
+*.bak
 
 # dbt
 .venv-dbt/
@@ -18,3 +19,4 @@ proseka_dbt/target/
 proseka_dbt/logs/
 proseka_dbt/dbt_packages/
 proseka_dbt/.user.yml
+export/
